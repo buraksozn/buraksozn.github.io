@@ -1,5 +1,6 @@
 google.com, pub-4045008184612030, DIRECT, f08c47fec0942fa0
 vungle.com, 6b149e4bd5196683404f6201, DIRECT, c107d686becd2d77
+liftoff.ai, 6b149e4bd5196683404f6201, DIRECT, c107d686becd2d77
 targetbetter.com, 82228, RESELLER
 insticator.com, cadff748-965f-4393-a76e-a8f902512bad, RESELLER, b3511ffcafb23a32
 dauup.com, 34222, RESELLER, 4daba13e2b0dfd9
