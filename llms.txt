@@ -1,0 +1,44 @@
+# Tolki Game — Independent Mobile & PC Game Studio
+
+> Tolki Game is an independent mobile and PC game studio creating fast, fun offline arcade, casual, and action games for Android, iOS, Fire Tablet, and Windows PC.
+
+## Official Studio Links
+- Studio Website: https://buraksozn.github.io/
+- Google Play Developer Page: https://play.google.com/store/apps/dev?id=7674103334712301322
+- Official YouTube Channel: https://www.youtube.com/@TolkiGame
+- Privacy Policy: https://sites.google.com/view/tolki-football-privacy
+- App-Ads Verification: https://buraksozn.github.io/app-ads.txt
+- Contact: tolkigame0@gmail.com
+
+## Published Mobile Games
+
+### Mini Soccer: Football 2027
+- Official Game Page (EN): https://buraksozn.github.io/games/mini-soccer-football-2027/
+- Official Game Page (TR): https://buraksozn.github.io/tr/games/mini-soccer-futbol-oyunu-2027/
+- Overview: Mini Soccer: Football 2027 brings 53 free offline 3D arcade football games and mini-game modes together in one fast mobile sports app for Android, Amazon Fire, and Google Play Games on PC (and 24 classic arcade modes on iOS App Store as "Tolki Football: Soccer Star").
+- Core Football Modes:
+  - Penalty & Free Kick Games: Step up as striker, adjust shot power, beat the goalkeeper, and score from tight angles.
+  - Football Runner & Dribbling Courses: Sprint down the pitch, dribble past defenders, dodge obstacles, pick multiplier gates, and reach the championship trophy.
+  - Street Soccer & Shooting Skills: Ball control, curved shot timing, target accuracy, and quick arcade football reflexes.
+  - National Team Flag Battle & Soccer Simulator: Physics-based 2D national team clashes and stadium tournaments.
+- Highlights: 100% offline mobile football game (no WiFi required), free-to-play, PEGI 3, 10 supported languages.
+- Download Links:
+  - Google Play (Android & Windows PC): https://play.google.com/store/apps/details?id=com.tolkigame.tolkifootball
+  - Google Play New Year Winter Event: https://play.google.com/store/apps/eventdetails/4830945700933197416
+  - Apple App Store (iPhone & iPad): https://apps.apple.com/us/app/tolki-football-soccer-star/id6833129228
+  - Amazon Appstore (Fire Tablet & Android): https://www.amazon.com/dp/B0HPD16N1X
+- Official Gameplay Trailers:
+  - https://www.youtube.com/watch?v=vkfVVBdV9DU
+  - https://www.youtube.com/watch?v=pZQcR6R431I
+
+## All 10 Localized Game Pages
+- English: https://buraksozn.github.io/games/mini-soccer-football-2027/
+- Turkish: https://buraksozn.github.io/tr/games/mini-soccer-futbol-oyunu-2027/
+- Arabic: https://buraksozn.github.io/ar/games/mini-soccer-football-2027/
+- German: https://buraksozn.github.io/de/games/mini-soccer-fussball-2027/
+- Spanish (LATAM): https://buraksozn.github.io/es/games/mini-soccer-futbol-2027/
+- French: https://buraksozn.github.io/fr/games/mini-soccer-football-2027/
+- Italian: https://buraksozn.github.io/it/games/mini-soccer-calcio-2027/
+- Malay: https://buraksozn.github.io/ms/games/mini-soccer-bola-sepak-2027/
+- Dutch: https://buraksozn.github.io/nl/games/mini-soccer-voetbal-2027/
+- Portuguese (Brazil): https://buraksozn.github.io/pt/games/mini-soccer-futebol-2027/
